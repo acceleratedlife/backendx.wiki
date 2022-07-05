@@ -8,12 +8,16 @@ https://al-test.figmat.com
 ssh:22 al-test.figmat.com
 
 # reset DB
-`rm /opt/al/test/al.db`
-`sudo service al-test restart`
+```
+rm /opt/al/test/al.db
+sudo service al-test restart
+```
 
 # download DB
 `curl -v -u admin:admin https://al-test.figmat.com/admin/backup`
 
 # install upgrades
-`sudo apt upgrade`
-`sudo shutdown -r now`
+```
+sudo apt upgrade
+sudo shutdown -r now
+```
