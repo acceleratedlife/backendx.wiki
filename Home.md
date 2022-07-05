@@ -15,3 +15,5 @@ ssh:22 al-test.figmat.com
 
 
 # install upgrades
+* sudo apt upgrade
+* sudo shutdown -r now
