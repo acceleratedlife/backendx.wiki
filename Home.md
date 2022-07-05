@@ -14,7 +14,7 @@ sudo service al-test restart
 ```
 
 # download DB
-`curl -v -u admin:admin https://al-test.figmat.com/admin/backup`
+`curl -o al.db -u admin:admin https://al-test.figmat.com/admin/backup `
 
 # install upgrades
 ```
