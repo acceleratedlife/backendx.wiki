@@ -21,7 +21,7 @@ sudo service al-test restart
 
 newschool.json content:
 
-`{"firstname":"test","lastname":"test","email":"test@email.com"}`
+`{"school":"School name","firstname":"test","lastname":"test","email":"test@email.com"}`
 
 
 # install upgrades
