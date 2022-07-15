@@ -49,7 +49,7 @@ event.json content:
 
 admin.json content:
 
-`{"Email":"test@test.com", SchoolId:"dkskdjs", FirstName:"first", LastName:"last"}`
+`{"Email":"test@test.com", "SchoolId":"dkskdjs", "FirstName":"first", "LastName":"last"}`
 
 # install upgrades
 ```
