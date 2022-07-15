@@ -24,21 +24,21 @@ newschool.json content:
 `{"School":"PHS", "FirstName": "Jon", "LastName": "work", "Email": "jj@jj.com", "City": "Stockton", "Zip": 94556}`
 
 # reset teacher/admin password:
-`curl -v -o ps.json -u admin:admin -d @newschool.json https://al-test.figmat.com/admin/resetPassword`
+`curl -v -o ps.json -u admin:admin -d @resetPassword.json https://al-test.figmat.com/admin/resetPassword`
 
 resetPassword.json content:
 
 `{"Email":"test@admin.com"}`
 
 # add a job:
-`curl -v -u admin:admin -d @newschool.json https://al-test.figmat.com/admin/jobDetails`
+`curl -v -u admin:admin -d @job.json https://al-test.figmat.com/admin/jobDetails`
 
 job.json content:
 
 `{"Title":"test@admin.com", "Pay":500, "Description": "work", "College": true}`
 
 # add an event:
-`curl -v -u admin:admin -d @newschool.json https://al-test.figmat.com/admin/eventDetails`
+`curl -v -u admin:admin -d @event.json https://al-test.figmat.com/admin/eventDetails`
 
 event.json content:
 
