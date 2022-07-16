@@ -17,7 +17,7 @@ sudo service al-test restart
 `curl -o al.db -u admin:admin https://al-test.figmat.com/admin/backup `
 
 # create new school:
-`curl -v -u admin:admin -d @newschool.json https://al-test.figmat.com/admin/new-school`
+`curl -v -o adminPassword.json -u admin:admin -d @newschool.json https://al-test.figmat.com/admin/new-school`
 
 newschool.json content:
 
@@ -30,19 +30,19 @@ resetPassword.json content:
 
 `{"Email":"test@admin.com"}`
 
-# add a job:
-`curl -v -u admin:admin -d @job.json https://al-test.figmat.com/admin/addJob`
+# add jobs:
+`curl -v -u admin:admin -d @job.json https://al-test.figmat.com/admin/addJobs`
 
-job.json content:
+jobs.json content:
 
-`{"Title":"test@admin.com", "Pay":500, "Description": "work", "College": true}`
+`[{"Title":"test@admin.com", "Pay":500, "Description": "work", "College": true}]`
 
-# add an event:
-`curl -v -u admin:admin -d @event.json https://al-test.figmat.com/admin/addEvent`
+# add events:
+`curl -v -u admin:admin -d @event.json https://al-test.figmat.com/admin/addEvents`
 
-event.json content:
+events.json content:
 
-`{"Positive":false, "Description":"Car Accident"}`
+`[{"Positive":false, "Description":"Car Accident"}]`
 
 # add an admin:
 `curl -v -u admin:admin -d @admin.json https://al-test.figmat.com/admin/addAdmin`
