@@ -56,3 +56,11 @@ admin.json content:
 sudo apt upgrade
 sudo shutdown -r now
 ```
+
+# check logs:
+runtime:
+`tail -f /opt/al/test/logs/al.log `
+analyze:
+`less -f /opt/al/test/logs/al.log`
+
+
