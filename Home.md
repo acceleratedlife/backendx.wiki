@@ -51,6 +51,9 @@ admin.json content:
 
 `{"Email":"test@test.com", "SchoolId":"dkskdjs", "FirstName":"first", "LastName":"last"}`
 
+# seedDB(development only)
+`curl -u admin:admin localhost:5000/admin/seedDb `
+
 # install upgrades
 ```
 sudo apt upgrade
