@@ -35,7 +35,7 @@ resetPassword.json content:
 
 jobs.json content:
 
-`[{"Title":"test@admin.com", "Pay":500, "Description": "work", "College": true}]`
+`[{"Title":"Teacher", "Pay":500, "Description": "work", "College": true}]`
 
 # add events:
 `curl -v -u admin:admin -d @event.json https://al-test.figmat.com/admin/addEvents`
