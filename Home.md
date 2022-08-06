@@ -9,8 +9,12 @@ ssh:22 al-test.figmat.com
 
 # reset DB
 ```
-rm /opt/al/test/al.db
-sudo service al-test restart
+sudo /opt/al/test/reset-testdb
+```
+
+# prod to test migration
+```
+sudo /opt/al/setup/prod2testdb <admin-password>
 ```
 
 # download DB
