@@ -56,7 +56,7 @@ admin.json content:
 `{"Email":"test@test.com", "SchoolId":"dkskdjs", "FirstName":"first", "LastName":"last"}`
 
 # seedDB(development only)
-`curl -u admin:admin -d events=@event.json -d jobs=@jobs.json localhost:5000/admin/seedDb`
+` cat events.json jobs.json | curl -u admin:admin -d @- localhost:5000/admin/seedDb`
 
 # advance time 15 days(development only)
 `curl -u admin:admin localhost:5000/admin/nextCollege`
