@@ -62,7 +62,7 @@ admin.json content:
 `curl -u admin:admin localhost:5000/admin/nextCollege`
 
 # advance time 5 days(development only)
-`curl -u admin:admin localhost:5000/admin/nextCollege`
+`curl -u admin:admin localhost:5000/admin/nextCareer`
 
 # advance time 24 hours(development only)
 `curl -u admin:admin localhost:5000/admin/nextDay`
