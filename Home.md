@@ -56,7 +56,7 @@ admin.json content:
 `{"Email":"test@test.com", "SchoolId":"dkskdjs", "FirstName":"first", "LastName":"last"}`
 
 # seedDB(development only)
-`curl -u admin:admin localhost:5000/admin/seedDb `
+`curl -u admin:admin -d events=@event.json -d jobs=@jobs.json localhost:5000/admin/seedDb `
 
 # install upgrades
 ```
