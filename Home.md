@@ -35,14 +35,14 @@ resetPassword.json content:
 `{"Email":"test@admin.com"}`
 
 # add jobs:
-`curl -v -u admin:admin -d @job.json https://al-test.figmat.com/admin/addJobs`
+`curl -v -u admin:admin -d @jobs.json https://al-test.figmat.com/admin/addJobs`
 
 jobs.json content:
 
 `[{"Title":"Teacher", "Pay":500, "Description": "work", "College": true}]`
 
 # add events:
-`curl -v -u admin:admin -d @event.json https://al-test.figmat.com/admin/addEvents`
+`curl -v -u admin:admin -d @events.json https://al-test.figmat.com/admin/addEvents`
 
 events.json content:
 
