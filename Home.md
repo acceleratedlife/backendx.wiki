@@ -73,6 +73,9 @@ admin.json content:
 # advance time 10 minutes(development only)
 `curl -u admin:admin localhost:5000/admin/nextMinutes`
 
+# reset clock to current time(development only)
+`curl -u admin:admin localhost:5000/admin/resetClock`
+
 # install upgrades
 ```
 sudo apt upgrade
