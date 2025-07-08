@@ -56,11 +56,12 @@ admin.json content:
 `{"Email":"test@test.com", "SchoolId":"dkskdjs", "FirstName":"first", "LastName":"last"}`
 
 # add an sysAdmin:
-`curl -v -u admin:admin -d @sysAdmin.json https://al-test.figmat.com/sysAdmin/addSysAdmin`
+`curl -v -H "Content-Type: application/json" -o sysAdminKey.json -u admin:admin -d @sysAdmin.json localhost:5000/admin/new-sysadmin
+`
 
 sysAdmin.json content:
 
-`{"Email":"test@test.com", "FirstName":"first", "LastName":"last"}`
+`{"Email":"aaa@aaa.com", "FirstName":"cc", "LastName":"cc", "PasswordSha":"pw123"}`
 
 # seedDB(development only)
 ` cat events.json jobs.json | curl -u admin:admin -d @- localhost:5000/admin/seedDb`
